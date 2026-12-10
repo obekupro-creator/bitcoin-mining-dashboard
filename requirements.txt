@@ -1,0 +1,3 @@
+# matplotlib is only needed for the optional profit chart.
+# The calculator and CSV export work with the standard library alone.
+matplotlib>=3.7

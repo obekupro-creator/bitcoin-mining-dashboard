@@ -1,0 +1,1 @@
+{"btc_price_usd":67000,"difficulty":80000000000000,"scenarios":[{"electricity_per_kwh":0.08,"hash_rate_ths":95,"name":"Antminer S19","power_w":3250},{"electricity_per_kwh":0.08,"hash_rate_ths":110,"name":"Antminer S19 Pro","power_w":3250},{"electricity_per_kwh":0.12,"hash_rate_ths":30,"name":"Small home rig","power_w":1200}]}
